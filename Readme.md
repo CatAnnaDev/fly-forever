@@ -1,4 +1,4 @@
-IMPORTANT this mod can't work without the good opcode, and all opcode are added here<br> > https://github.com/PsykoDev/Full-Opcode-Tera-EU-NA <br>
+IMPORTANT this mod can't work without the good opcode, and all opcode are added here<br> > https://github.com/CatAnnaDev/Full-Opcode-Tera-EU-NA <br>
 S_CANT_FLY_ANYMORE = 30869 EU 103.2 <br>
 S_CANT_FLY_ANYMORE = 30869 NA 103.2
 

@@ -3,7 +3,7 @@
     "config-default.json": "51e2fab013cc1d04df6f8d6ea6991c7679ec983e6d6ac40043214f7780069c2d",
     "index.js": "0d7e263ba3940feb0febb0dda598007af1c4ece8e1955f5c00bff336afbeee97",
     "mod.json": "092f2ec36df904f5d314d89c96b325b71447d99e2229536df627335714a9a6fb",
-    "module.json": "dfa491f14640e81a3345d62be88ca066fab39e260bd2ef1580467646216c16af"
+    "module.json": "327c6d44b26438a09859b8beaa23492a5eef6b3e9e7fdde588487bd859152356"
   },
   "defs": {
     "C_PLAYER_FLYING_LOCATION": 4,
